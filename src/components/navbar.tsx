@@ -73,7 +73,7 @@ export const Navbar: React.FC = () => {
           >
             <Icon icon="lucide:code" className="text-primary text-2xl" />
             <h2 className="font-bold text-inherit text-lg">
-              Rahul A P <span className="text-primary">(zccott)</span>
+              Rahul <span className="text-primary">A P </span>
             </h2>
           </motion.div>
         </NavbarBrand>

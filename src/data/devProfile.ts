@@ -10,7 +10,7 @@ export const devProfile = {
       icon: "simple-icons:github",
     },
     {
-      href: "https://www.linkedin.com/in/zccott",
+      href: "https://www.linkedin.com/in/rahulapjs",
       label: "LinkedIn",
       icon: "simple-icons:linkedin",
     },
